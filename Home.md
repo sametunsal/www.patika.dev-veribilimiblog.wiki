@@ -1,0 +1,23 @@
+Welcome to the www.patika.dev-veribilimiblog wiki!
+
+Merhaba,
+Ben veri bilimi üzerine kariyerini inşa etmek isteyen ve kariyeri henüz başlamadan sonlanan bir odyologum. Veri bilimi ile ilgili dokümanları araştırırken aklıma ihtisasını yapmış olduğum alanla ilgili bir yazı yazmak geldi.
+Evet, muhtemelen çoğunuz odyolog ya da odyolojinin ne anlama geldiğini bilmiyorsunuz. Odyolojinin ne anlama geldiğine isterseniz ufak bir şekilde değinelim. Kısaca özetlemek gerekirse odyoloji, işitsel ve vestibüler (denge sistemine bağlı) disfonksiyonları olanlara yardım etmeye adanmış bir alan olan işitme ve işitme bozukluklarının incelenmesidir. Bu çalışma, değerlendirme, rehabilitasyon, danışmanlık, eğitim, araştırma ve/veya tarama/önleme içerebilir. Odyologlar da bu alanda eğitim almış uzman kişilere verilen unvandır.[Handbook Of Clinical Audiology, Jack Katz, Seventh Edition, Chapter I, pp.3]
+
+Veri bilimi ile odyolojinin ilişkisi kafanızda şu an tam olarak canlanmamış olabilir ki gayet doğal bir reaksiyon olduğunu söyleyebilirim. Yazımın devamında veri bilimi-odyoloji ilişkisini açıklamadan önce aslında hayatımızın her anında bir veri oluşturduğumuzu ya da depoladığımızı ifade etmek istiyorum. Nasıl ki yolda yürürken gördüğümüz bir otobüs durağının ismi, bir reklam tabelasında yer alan film zihnimizde bir veri olarak depolanıyorsa attığımız adım sayısı, kat ettiğimiz yol mesafesi gibi unsurlar da mobil cihazlar için bir veri kaynağı sağlıyor.
+
+Akademik anlamda ise veri analizi şöyle açıklanmış: Günümüzde analitik çok önemli bir konudur ve modern organizasyonlarda neredeyse tüm seviyeleri etkilemektedir. Analitik, birçok veri odaklı araştırmacı tarafından da kullanılır. Veriler toplanır ve analiz edilir ve bu analitik çalışmanın sonuçları ya hipotezimizi kanıtlar ya da hipotezimizin iç yüzüne ışık tutar.[RapidMiner Data Mining Use Cases and Business Analytics Applications, Markus Hofmann, Ralf Klinkenberg, Chapter I, pp.3]
+
+Şimdi gelelim odyoloji ile veri biliminin ilişkisine. 2021 yılında Amerika Birleşik Devleteri'nde yapılan bir araştırmada 430 milyondan fazla insanın işitme kaybıyla yaşadığı ve bu sayının önümüzdeki otuz yıl içinde neredeyse ikiye katlanarak 700 milyonun üzerine çıkacağı ortaya konmuş (https://www.statista.com/topics/3491/hearing-loss-in-the-us/#topicHeader__wrapper). Yine Amerika Birleşik Devletleri kaynaklı çalışmada 2019 yılında 45 yaş ve üzeri yetişkinlerin %7,1'inin işitme cihazı kullandığı belirtilmiş (https://www.cdc.gov/nchs/products/databriefs/db414.htm.).
+
+Gelişen teknoloji ile beraber çeşitli türlerdeki ve derecedeki işitme kayıpları için işitme cihazı geliştiricileri gerçeğe en yakın sesi kullanıcılara sunmak için büyük eforlar sarf etmekte. İşitme kayıplı kullanıcılara daha iyi bir işitme deneyimi sunmak için onlardan alınacak geri bildirimlerse işitme cihazı teknolojisinin ilerlemesinde büyük öneme sahip. İşte tam bu noktada veri bilimi devreye giriyor. Yeni nesil işitme cihazlarının neredeyse çoğu bluetooth yoluyla bilgisayarlara veya mobil cihazlara bağlanıyor ve işitme cihazının ayarını yapmak isteyen odyologlar da bilgisayardaki yazılım ile erişim sağlayabiliyorlar.
+
+İşitme cihazının data loggerı sayesinde odyologlar, hastanın işitme cihazını gün içinde ne kadar süre  ve hangi ortamlarda kullandığını, günün hangi saatinde kullanmaya başlayıp hangi saatinde kullanmayı bıraktığını görebiliyorlar. Bu veriler, hastanın cihazını ne kadar etkili ve verimli kullandığı hakkında odyologa bilgi verdiği gibi cihazların ne kadar sürede şarj edildiği ve bir tam şarj ile işitme cihazının kaç saat çalıştığı hakkındaki bilgiler ise işitme cihazı geliştiricileri için bir kaynak oluşturuyor.
+
+Veri bilimi sayesinde odyolog, gerekli gördüğü yerde hastaya cihaz kullanımı hakkında uyarılarda bulunurken işitme cihazı geliştiricisi firma ise aldıkları geri bildirimler sayesinde yeni teknolojiler geliştiriyor ve daha iyi bir deneyim sunuyor. Hastanın verilerinin tutulması ve bunların daha sonra analiz edilip bir çıkarım sağlanması bizim için ne kadar doğal bir sürece tabi olarak görülse de işin aslına baktığımızda bütün bu geri bildirim zincirinin veri bilimi sayesinde işlediğini ifade etmek yanlış olmaz.
+
+Yukarıda da bahsettiğim gibi attığımız her bir adım hatta aldığımız nefes dahi bir veri oluşturabiliyor ve gittikçe artan dünya popülasyonunu düşünürsek ileride işlenmeyi bekleyen birçok veri bizleri bekliyor gibi görünüyor.
+
+Samet Ünsal
+
+www.patika.dev
